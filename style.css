@@ -1,0 +1,160 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #141e30, #243b55); /* dark blue gradient */
+  color: #f1f1f1;
+}
+
+.container {
+  width: 420px;
+  padding: 25px 30px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.05); /* glass effect */
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+#badhwa {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #ff416c, #ff4b2b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  justify-content: center;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #f1f1f1;
+}
+
+input[type="text"]::placeholder {
+  color: #aaa;
+}
+
+button#mybutton {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button#mybutton:hover {
+  background: linear-gradient(90deg, #0072ff, #00c6ff);
+  transform: scale(1.05);
+}
+
+
+
+#ulist {
+  margin-top: 20px;
+  padding-left: 0;
+  list-style: none;
+  width: 100%;
+}
+
+#ulist li {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #ffd369;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+#ulist li:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+#ulist li.completed {
+  background-color: #25c90c; /* green when completed */
+  color: #fff;              /* optional: make text white for contrast */
+}
+
+
+#ulist li button {
+  /* background: #6bff2b; */
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 6px;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#ulist li button:hover {
+  /* background: #ff6b5a; */
+  transform: scale(1.1);
+}
+
+/* common button styling */
+.task-btn {
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+/* complete (✔) button */
+.complete-btn {
+  background: #25c90c;
+  color: #ffffff;
+}
+.complete-btn.active {
+  background: #25c90c;   /* green */
+  color: #fff;
+}
+.complete-btn:hover {
+  background: #bbb;
+}
+
+/* delete (❌) button */
+.delete-btn {
+  background: #ff4b2b;
+  color: #fff;
+}
+.delete-btn:hover {
+  background: #ff6b5a;
+  transform: scale(1.1);
+}
+
+.task-actions {
+  display: flex;
+  gap: 8px;         /* spacing between ✔ and ❌ */
+  margin-left: auto; /* pushes the container to the right */
+}
